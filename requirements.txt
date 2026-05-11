@@ -1,0 +1,19 @@
+# Tested on Python 3.13.
+# Versions pinned to what the committed notebook outputs were produced with.
+
+numpy==2.5.2
+pandas==3.0.5
+scikit-learn==1.9.0
+imbalanced-learn==0.14.2
+shap==0.52.0
+
+matplotlib==3.11.1
+seaborn==0.13.2
+
+# To run the notebooks
+jupyterlab>=4.0
+ipykernel==7.3.0
+ipywidgets==8.1.8
+
+# Tests
+pytest>=8.0
