@@ -1,0 +1,15 @@
+NOTICE
+
+This repository is licensed MIT (see LICENSE), with one exception.
+
+The dataset in data/ is NOT covered by the MIT licence. It is redistributed under
+CC BY 4.0 and remains copyright of its original authors:
+
+  Carrard, V., Bourquin, C., Berney, S., Schlegel, K., Gaume, J., Bart, P.-A.,
+  Preisig, M., Schmid Mast, M., & Berney, A. (2022). Dataset for the paper "The
+  relationship between medical students' empathy, mental health, and burnout: A
+  cross-sectional study" published in Medical Teacher (2022).
+  Zenodo. https://doi.org/10.5281/zenodo.5702895
+
+Full terms: https://creativecommons.org/licenses/by/4.0/
+Attribution and provenance: data/README.md

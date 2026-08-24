@@ -410,5 +410,5 @@ What generalised past this dataset is written up separately in
 
 ## Licence
 
-Code MIT (see [`LICENSE`](LICENSE)). Data CC BY 4.0, © the original authors: see
-[`data/README.md`](data/README.md).
+Code MIT (see [`LICENSE`](LICENSE)). The dataset is **not** MIT: it is CC BY 4.0,
+© the original authors — see [`NOTICE`](NOTICE) and [`data/README.md`](data/README.md).
